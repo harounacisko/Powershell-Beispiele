@@ -1,0 +1,40 @@
+<books>
+  <book>
+    <chapter>
+      <title>Title A</title>
+    </chapter>
+    <chapter>
+      <text>Text A</text>
+    </chapter>
+    <chapter>
+      <text>Text A.1</text>
+    </chapter>
+  </book>
+  <book>
+    <chapter>
+      <title>Title B</title>
+    </chapter>
+    <chapter>
+      <text>Text B</text>
+    </chapter>
+  </book>
+  <book>
+    <chapter>
+      <title>Title C</title>
+    </chapter>
+    <chapter>
+      <text>Text C</text>
+    </chapter>
+  </book>
+  <book>
+    <chapter>
+      <title>Title D</title>
+    </chapter>
+    <chapter>
+      <text>Text D</text>
+    </chapter>
+    <chapter>
+      <text>Text D.1</text>
+    </chapter>
+  </book>
+</books>

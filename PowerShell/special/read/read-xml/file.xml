@@ -1,0 +1,22 @@
+<bestellungen xmlns:produkt="http://localhost/XML/produkt"
+    xmlns:kunde="http://localhost/XML/kunde" xmlns:n="http://localhost/XML/n" xmlns:m="http://localhost/XML/m">
+    <bestellung>
+        <produkt:nummer n:id="13744924171#0" m:id="testABAV">p49393</produkt:nummer>
+        <produkt:name>JXY Rasierer VC100</produkt:name>
+        <produkt:menge>1</produkt:menge>
+        <produkt:preis>69,--</produkt:preis>
+        <kunde:nummer>k2029</kunde:nummer>
+        <kunde:name>Meier, Fritz</kunde:name>
+        <kunde:lieferadresse>Donnerbalkenstr.14, 80111 München</kunde:lieferadresse>
+    </bestellung>
+
+    <bestellung>
+        <produkt:nummer n:id="13744924300#0" m:id="testAHHH">p45893</produkt:nummer>
+        <produkt:name>Wasserfilter</produkt:name>
+        <produkt:menge>2</produkt:menge>
+        <produkt:preis>23,--</produkt:preis>
+        <kunde:nummer>k2542</kunde:nummer>
+        <kunde:name>Meier, Fritz</kunde:name>
+        <kunde:lieferadresse>Hauptstrasse 25, 80554 München</kunde:lieferadresse>
+    </bestellung>
+</bestellungen>

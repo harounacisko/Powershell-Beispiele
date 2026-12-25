@@ -1,0 +1,21 @@
+<office>
+  <staff branch="IT" Type="sales" positionId="1" testekoId="Tobias Weltner Cofi Heidecke">
+    <employee>
+      <Name>Tobias Weltner</Name>
+      <function>management</function>
+      <age>39</age>
+    </employee>
+    <employee>
+      <Name>Cofi Heidecke</Name>
+      <function>security</function>
+      <age>4</age>
+    </employee>
+  </staff>
+  <staff branch="IT" Type="Technology" positionId="2" testekoId="Jean Moulin">
+    <employee>
+      <Name>Jean Moulin</Name>
+      <function>Sergent</function>
+      <age>39</age>
+    </employee>
+  </staff>
+</office>

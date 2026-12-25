@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Book>
+  <projects>
+    <project name="Book1" date="2009-01-20">
+      <editions>
+        <edition language="English">En.Book1.com</edition>
+        <edition language="German">Ge.Book1.Com</edition>
+        <edition language="French">Fr.Book1.com</edition>
+        <edition language="Polish">Pl.Book1.com</edition>
+      </editions>
+    </project>
+  </projects>
+</Book>

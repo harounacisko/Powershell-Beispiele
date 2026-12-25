@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<bestellungen>
+    <bestellung>
+        <nummer id="1">p49393</nummer>
+        <name>JXY Rasierer VC100</name>
+        <menge>1</menge>
+        <preis>69,--</preis>
+        <nummer id="2">k2029</nummer>
+        <name>Meier, Fritz</name>
+        <lieferadresse>Donnerbalkenstr.14, 80111 München</lieferadresse>
+    </bestellung>
+
+    <bestellung>
+        <nummer id="3">p45893</nummer>
+        <name>Wasserfilter</name>
+        <menge>2</menge>
+        <preis>23,--</preis>
+        <nummer id="4">k2542</nummer>
+        <name>Meier, Fritz</name>
+        <lieferadresse>Hauptstrasse  25, 80554 München</lieferadresse>
+    </bestellung>
+</bestellungen>
